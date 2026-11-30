@@ -1,47 +1,50 @@
-# Portfolio
+# Amelia Knapik | Analytics Portfolio
 
-Welcome to My Portfolio!
+Hi, I’m Amelia! I’m double majoring in AI for Business and Business Intelligence & Analytics. I’m interested in using data to understand business problems and help people make better decisions.
 
-Hi! I'm Amelia Knapik, and I'm currently double majoring in AI for Business and Business Intelligence & Analytics. I'm interested in how data and technology can be used to better understand businesses, solve problems, and make smarter decisions.
+[LinkedIn](https://www.linkedin.com/in/amelia-knapik/) · [Tableau Public](https://public.tableau.com/app/profile/amelia.knapik/vizzes)
 
-This portfolio is a collection of projects I've worked on throughout my college courses. It highlights some of the skills I've learned and how I've applied them to different assignments and real-world problems.
+## R Programming
 
-Thanks for checking out my work!
+### R Package Presentation
 
-## My Projects
+My R Programming midterm presentation covers data analysis and visualization. The accompanying script shows the code behind the presentation.
 
-### R Programming Midterm Presentation
+[View presentation](R/RPackage%20Presentation.pdf) · [View R script](R/R%20Package%20Presentation%20Script.R)
 
-This presentation highlights my work in R Programming, including data analysis, visualizations, and the skills I've developed throughout the course.
+### Titanic Dataset Analysis
 
-[View My Presentation](https://github.com/Amelqaa/Portfolio/blob/main/RPackage%20Presentation.pdf)
+An exploratory analysis of the Titanic dataset in R.
 
-## Research & Conferences
+[View analysis](R/Titanic%20Dataset%20Analysis)
 
-### HAROS Conference Presentation
+## Python, SQL & Tableau Projects
 
-This presentation highlights my involvement in the HAROS Conference, where I had the opportunity to share my work and present my findings.
+| Project | What it covers |
+| --- | --- |
+| [Python Schedule Visualizer](Python/schedule_visualizer.py) | Turns scheduling output into a formatted Excel workbook. |
+| [SQL Ticketing Database](SQL/Schema.sql) | Defines a database for events, venues, ticket listings, and sales. |
+| [Microsoft Access Project](SQL/SQL%20Code%20MS%20Access.docx) | SQL coursework using Microsoft Access. |
+| [Tableau Public Portfolio](https://public.tableau.com/app/profile/amelia.knapik/vizzes) | Interactive dashboards and data visualizations. |
 
-[View My HAROS Conference Presentation](https://github.com/Amelqaa/Portfolio/blob/main/HAROS2026.pdf)
+## Research & Presentations
 
-### Final Analysis Report
-This project involved analyzing data for Penske and presenting key findings and insights in a final report.
+### HAROS 2026 Conference Presentation
 
-[View Final Report](https://github.com/Amelqaa/Portfolio/blob/main/Analysis%20Findings%20Final%20Report.pdf)
+I shared my work and presented my findings at the HAROS Conference.
 
-## Dashboards
-### Tableau Public
+[View conference presentation](HAROS2026.pdf)
 
-I've used Tableau to create interactive dashboards and explore data through visualizations. You can view my Tableau projects and dashboards on my Tableau Public profile.
-
-[View My Tableau Public Portfolio](https://public.tableau.com/app/profile/amelia.knapik/vizzes)
+## Internship Projects
 
 ### Qlik Dashboard
-During my internship, I created Qlik dashboards to visualize data, identify trends, and support business decisions.
 
-[View Qlik Dashboards](https://github.com/Amelqaa/Portfolio/blob/main/Qlik%20Dashboard.pdf)
+I created Qlik dashboards during my internship to visualize data and identify trends that could support business decisions.
 
+[View dashboard PDF](Qlik%20Dashboard.pdf)
 
-## Connect With Me On LinkedIn
+### Penske Analysis Report
 
-[LinkedIn – Amelia Knapik](https://www.linkedin.com/in/amelia-knapik/)
+I analyzed data for Penske and summarized the key findings in a final report.
+
+[View final report](Analysis%20Findings%20Final%20Report.pdf)
