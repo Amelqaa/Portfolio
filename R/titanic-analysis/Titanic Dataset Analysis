@@ -1,10 +1,11 @@
 #Titanic Dataset Analysis
 
-data_dir <- paste0("/Users/admin/Desktop/DOC/DSS 665/Datasets/")
-data_file <- file.path(data_dir, "titanic.csv")
+data_file <- "titanic.csv"
+
 if (!file.exists(data_file)) {
-  stop("Save loan_applications_logistic.csv in data_dir, or edit data_dir.")
+  stop("Put titanic.csv in the same folder as the Titanic analysis script.")
 }
+
 titanic <- read.csv(data_file)
 head(titanic)
 str(titanic)
