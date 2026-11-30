@@ -4,13 +4,12 @@ Hi, I’m Amelia! I’m double majoring in AI for Business and Business Intellig
 
 [LinkedIn](https://www.linkedin.com/in/amelia-knapik/) · [Tableau Public](https://public.tableau.com/app/profile/amelia.knapik/vizzes)
 
+[About Me](about-me/README.md)
+
 ## R Programming
 
-### R Package Presentation
-
-My R Programming midterm presentation covers data analysis and visualization. The accompanying script shows the code behind the presentation.
-
-[View presentation](R/RPackage%20Presentation.pdf) · [View R script](R/R%20Package%20Presentation%20Script.R)
+- [R Package Presentation](R/r-package-presentation/README.md) · Midterm slides and R script
+- [Titanic Dataset Analysis](R/titanic-analysis/README.md) · Exploratory analysis in R
 
 ### Titanic Dataset Analysis
 
