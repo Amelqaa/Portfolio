@@ -8,14 +8,13 @@ Hi, I’m Amelia! I’m double majoring in AI for Business and Business Intellig
 
 ## R Programming
 
-- [R Package Presentation](R/r-package-presentation/README.md) · Midterm slides and R script
-- [Titanic Dataset Analysis](R/titanic-analysis/README.md) · Exploratory analysis in R
+### [R Package Presentation](R/r-package-presentation/README.md)
 
-### Titanic Dataset Analysis
+Midterm presentation with slides and an accompanying R script.
 
-An exploratory analysis of the Titanic dataset in R.
+### [Titanic Dataset Analysis](R/titanic-analysis/README.md)
 
-[View analysis](R/Titanic%20Dataset%20Analysis)
+Exploratory analysis of the Titanic dataset in R.
 
 ## Python, SQL & Tableau Projects
 
