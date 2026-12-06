@@ -39,5 +39,5 @@ skim_without_charts(evals, score, age, bty_avg)
 # Save skim output summary as an object
 skim_results <- skim(evals)
 class(skim_results)
-View(skim_results)
+print(skim_results)
 
