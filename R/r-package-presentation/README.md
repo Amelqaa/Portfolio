@@ -18,4 +18,11 @@ and average beauty rating.
 - [View the presentation slides](RPackage%20Presentation.pdf)
 - [View the R script](R%20Package%20Presentation%20Script.R)
 
+## How to Run
+
+1. Download the R script and put `evals.csv` in the same folder.
+2. In the RStudio Console, run `install.packages("skimr")` once if needed.
+3. Run `source(file.choose(), chdir = TRUE, echo = TRUE)` and select
+   `R Package Presentation Script.R`. The summaries appear in the Console.
+
 [Back to my portfolio](../../README.md)
