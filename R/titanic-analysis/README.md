@@ -1,6 +1,15 @@
 # Titanic Dataset Analysis
 
-I explored the Titanic dataset in R. The script contains my analysis.
+## Project Overview
+
+I used R to analyze survival among 891 Titanic passengers. I fit two
+logistic regression models to explore how passenger characteristics
+such as age and ticket class were associated with survival.
+
+## Key Finding
+
+In this dataset, 63% of first-class passengers survived, compared
+with 47% of second-class passengers and 24% of third-class passengers.
 
 - [View the analysis script](../titanic-analysis/Titanic%20Dataset%20Analysis)
 
