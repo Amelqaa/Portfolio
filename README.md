@@ -20,7 +20,7 @@ Exploratory analysis of the Titanic dataset in R.
 
 | Project | What it covers |
 | --- | --- |
-| [Python Schedule Visualizer](Python/schedule_visualizer.py) | Turns scheduling output into a formatted Excel workbook. |
+| [Python Schedule Visualizer](Python/README.md) | Turns scheduling output into a formatted Excel workbook. |
 | [SQL Ticketing Database](SQL/Schema.sql) | Defines a database for events, venues, ticket listings, and sales. |
 | [Microsoft Access Project](SQL/SQL%20Code%20MS%20Access.docx) | SQL coursework using Microsoft Access. |
 | [Tableau Public Portfolio](https://public.tableau.com/app/profile/amelia.knapik/vizzes) | Interactive dashboards and data visualizations. |
