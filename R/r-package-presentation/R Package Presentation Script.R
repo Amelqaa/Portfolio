@@ -1,7 +1,13 @@
 #RPackage Presentation Script
 
 # Load data
-evals <- read.csv("/Users/admin/Desktop/DOC/DSS 665/evals.csv", header = TRUE)
+data_file <- "evals.csv"
+
+if (!file.exists(data_file)) {
+  stop("Put evals.csv in the same folder as the R script.")
+}
+
+evals <- read.csv(data_file, header = TRUE)
 
 head(evals)
 
