@@ -31,7 +31,7 @@ Exploratory analysis of the Titanic dataset in R.
 
 I shared my work and presented my findings at the HAROS Conference.
 
-[View conference presentation](HAROS2026.pdf)
+[View HAROS project](haros-2026/README.md)
 
 ## Internship Projects
 
